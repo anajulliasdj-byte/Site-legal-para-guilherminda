@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<title>Site legal</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Franklin Gothic Medium','Arial Narrow',Arial,sans-serif;
+    background:linear-gradient(180deg,#004d26,#007a33,#004d26);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* estrelas no fundo */
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background-image: radial-gradient(rgb(201,187,113) 1px, transparent 1px);
+    background-size:40px 40px;
+    opacity:0.3;
+}
+
+/* escudo no fundo */
+.escudo{ 
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    opacity:0.08;
+    width:400px;
+    z-index:0;
+}
+
+/* container principal */
+.container{ 
+    position:relative; 
+    padding:60px 20px; 
+    z-index:1;
+}
+
+/* título */
+h1{ 
+    font-size:3em; 
+    color:#208d17; 
+    text-shadow:0 0 20px #0d883c; 
+}
+
+/* cartão */
+.card{
+    background:rgba(20,20,20,0.9);
+    border:2px solid #088523;
+    border-radius:20px;
+    padding:30px;
+    margin:40px auto;
+    max-width:600px;
+    box-shadow:0 0 25px rgba(9,141,53,0.6);
+}
+
+/* botão */
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:#0b7a30;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+/* mensagem escondida */
+#mensagem{
+    margin-top:25px;
+    font-size:20px;
+    display:none;
+    color:#107230;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- escudo do Palmeiras no fundo -->
+<img class="escudo" src="img/Palmeiras_logo.svg">
+
+<div class="stars"></div>
+
+<div class="container">
+
+<h1>Que o Palmeiras ganhe hoje! Tudo seu nada deles. </h1>
+
+<div class="card">
+
+<p>
+Hoje é dia de torcer muito pelo seu Verdão
+</p>
+
+<button onclick="mostrarMensagem()">Mensagem secreta</button>
+
+<div id="mensagem">
+URULLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL 
+</div>
+
+</div>
+</div>
+
+<script>
+function mostrarMensagem(){
+    document.getElementById("mensagem").style.display="block";
+}
+</script>
+
+</body>
+</html>
